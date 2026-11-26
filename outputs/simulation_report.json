@@ -1,0 +1,579 @@
+{
+    "generated_at": "2026-11-27T00:21:43.663946+05:30",
+    "cpu": {
+        "FCFS": {
+            "average_waiting_time": 4.75,
+            "average_turnaround_time": 8.75,
+            "average_response_time": 4.75,
+            "cpu_utilization": 100.0,
+            "throughput": 0.25,
+            "makespan": 16,
+            "total_burst_time": 16,
+            "processes": [
+                {
+                    "pid": "P1",
+                    "start": 0,
+                    "completion": 7,
+                    "waiting": 0,
+                    "turnaround": 7
+                },
+                {
+                    "pid": "P2",
+                    "start": 7,
+                    "completion": 11,
+                    "waiting": 5,
+                    "turnaround": 9
+                },
+                {
+                    "pid": "P3",
+                    "start": 11,
+                    "completion": 12,
+                    "waiting": 7,
+                    "turnaround": 8
+                },
+                {
+                    "pid": "P4",
+                    "start": 12,
+                    "completion": 16,
+                    "waiting": 7,
+                    "turnaround": 11
+                }
+            ]
+        },
+        "SJF": {
+            "average_waiting_time": 4.0,
+            "average_turnaround_time": 8.0,
+            "average_response_time": 4.0,
+            "cpu_utilization": 100.0,
+            "throughput": 0.25,
+            "makespan": 16,
+            "total_burst_time": 16,
+            "processes": [
+                {
+                    "pid": "P1",
+                    "start": 0,
+                    "completion": 7,
+                    "waiting": 0,
+                    "turnaround": 7
+                },
+                {
+                    "pid": "P3",
+                    "start": 7,
+                    "completion": 8,
+                    "waiting": 3,
+                    "turnaround": 4
+                },
+                {
+                    "pid": "P2",
+                    "start": 8,
+                    "completion": 12,
+                    "waiting": 6,
+                    "turnaround": 10
+                },
+                {
+                    "pid": "P4",
+                    "start": 12,
+                    "completion": 16,
+                    "waiting": 7,
+                    "turnaround": 11
+                }
+            ]
+        },
+        "Priority": {
+            "average_waiting_time": 5.5,
+            "average_turnaround_time": 9.5,
+            "average_response_time": 5.5,
+            "cpu_utilization": 100.0,
+            "throughput": 0.25,
+            "makespan": 16,
+            "total_burst_time": 16,
+            "processes": [
+                {
+                    "pid": "P1",
+                    "start": 0,
+                    "completion": 7,
+                    "waiting": 0,
+                    "turnaround": 7
+                },
+                {
+                    "pid": "P2",
+                    "start": 7,
+                    "completion": 11,
+                    "waiting": 5,
+                    "turnaround": 9
+                },
+                {
+                    "pid": "P4",
+                    "start": 11,
+                    "completion": 15,
+                    "waiting": 6,
+                    "turnaround": 10
+                },
+                {
+                    "pid": "P3",
+                    "start": 15,
+                    "completion": 16,
+                    "waiting": 11,
+                    "turnaround": 12
+                }
+            ]
+        },
+        "Round Robin": {
+            "average_waiting_time": 5.0,
+            "average_turnaround_time": 9.0,
+            "average_response_time": 1.5,
+            "cpu_utilization": 100.0,
+            "throughput": 0.25,
+            "makespan": 16,
+            "total_burst_time": 16,
+            "processes": [
+                {
+                    "pid": "P1",
+                    "start": 0,
+                    "completion": 16,
+                    "waiting": 9,
+                    "turnaround": 16
+                },
+                {
+                    "pid": "P2",
+                    "start": 2,
+                    "completion": 9,
+                    "waiting": 3,
+                    "turnaround": 7
+                },
+                {
+                    "pid": "P3",
+                    "start": 6,
+                    "completion": 7,
+                    "waiting": 2,
+                    "turnaround": 3
+                },
+                {
+                    "pid": "P4",
+                    "start": 9,
+                    "completion": 15,
+                    "waiting": 6,
+                    "turnaround": 10
+                }
+            ]
+        }
+    },
+    "cpu_winners": {
+        "best_waiting_time": "SJF",
+        "best_turnaround_time": "SJF",
+        "best_response_time": "Round Robin"
+    },
+    "memory": {
+        "first_fit": {
+            "strategy": "first_fit",
+            "allocations": [
+                {
+                    "process": "P1",
+                    "size": 212,
+                    "block": 2,
+                    "status": "Allocated"
+                },
+                {
+                    "process": "P2",
+                    "size": 417,
+                    "block": 5,
+                    "status": "Allocated"
+                },
+                {
+                    "process": "P3",
+                    "size": 112,
+                    "block": 2,
+                    "status": "Allocated"
+                },
+                {
+                    "process": "P4",
+                    "size": 426,
+                    "block": null,
+                    "status": "Not Allocated"
+                }
+            ],
+            "remaining_blocks": [
+                100,
+                176,
+                200,
+                300,
+                183
+            ],
+            "total_memory": 1700,
+            "used_memory": 741,
+            "free_memory": 959,
+            "utilization_percent": 43.59
+        },
+        "best_fit": {
+            "strategy": "best_fit",
+            "allocations": [
+                {
+                    "process": "P1",
+                    "size": 212,
+                    "block": 4,
+                    "status": "Allocated"
+                },
+                {
+                    "process": "P2",
+                    "size": 417,
+                    "block": 2,
+                    "status": "Allocated"
+                },
+                {
+                    "process": "P3",
+                    "size": 112,
+                    "block": 3,
+                    "status": "Allocated"
+                },
+                {
+                    "process": "P4",
+                    "size": 426,
+                    "block": 5,
+                    "status": "Allocated"
+                }
+            ],
+            "remaining_blocks": [
+                100,
+                83,
+                88,
+                88,
+                174
+            ],
+            "total_memory": 1700,
+            "used_memory": 1167,
+            "free_memory": 533,
+            "utilization_percent": 68.65
+        },
+        "worst_fit": {
+            "strategy": "worst_fit",
+            "allocations": [
+                {
+                    "process": "P1",
+                    "size": 212,
+                    "block": 5,
+                    "status": "Allocated"
+                },
+                {
+                    "process": "P2",
+                    "size": 417,
+                    "block": 2,
+                    "status": "Allocated"
+                },
+                {
+                    "process": "P3",
+                    "size": 112,
+                    "block": 5,
+                    "status": "Allocated"
+                },
+                {
+                    "process": "P4",
+                    "size": 426,
+                    "block": null,
+                    "status": "Not Allocated"
+                }
+            ],
+            "remaining_blocks": [
+                100,
+                83,
+                200,
+                300,
+                276
+            ],
+            "total_memory": 1700,
+            "used_memory": 741,
+            "free_memory": 959,
+            "utilization_percent": 43.59
+        }
+    },
+    "deadlock": {
+        "safe": true,
+        "status": "SAFE",
+        "safe_sequence": [
+            "P1",
+            "P3",
+            "P4",
+            "P0",
+            "P2"
+        ],
+        "need": [
+            [
+                7,
+                4,
+                3
+            ],
+            [
+                1,
+                2,
+                2
+            ],
+            [
+                6,
+                0,
+                0
+            ],
+            [
+                0,
+                1,
+                1
+            ],
+            [
+                4,
+                3,
+                1
+            ]
+        ],
+        "available": [
+            3,
+            3,
+            2
+        ]
+    },
+    "disk": {
+        "FCFS": {
+            "sequence": [
+                53,
+                98,
+                183,
+                37,
+                122,
+                14,
+                124,
+                65,
+                67
+            ],
+            "movements": [
+                {
+                    "from": 53,
+                    "to": 98,
+                    "movement": 45
+                },
+                {
+                    "from": 98,
+                    "to": 183,
+                    "movement": 85
+                },
+                {
+                    "from": 183,
+                    "to": 37,
+                    "movement": 146
+                },
+                {
+                    "from": 37,
+                    "to": 122,
+                    "movement": 85
+                },
+                {
+                    "from": 122,
+                    "to": 14,
+                    "movement": 108
+                },
+                {
+                    "from": 14,
+                    "to": 124,
+                    "movement": 110
+                },
+                {
+                    "from": 124,
+                    "to": 65,
+                    "movement": 59
+                },
+                {
+                    "from": 65,
+                    "to": 67,
+                    "movement": 2
+                }
+            ],
+            "total_head_movement": 640,
+            "average_head_movement": 80.0
+        },
+        "SSTF": {
+            "sequence": [
+                53,
+                65,
+                67,
+                37,
+                14,
+                98,
+                122,
+                124,
+                183
+            ],
+            "movements": [
+                {
+                    "from": 53,
+                    "to": 65,
+                    "movement": 12
+                },
+                {
+                    "from": 65,
+                    "to": 67,
+                    "movement": 2
+                },
+                {
+                    "from": 67,
+                    "to": 37,
+                    "movement": 30
+                },
+                {
+                    "from": 37,
+                    "to": 14,
+                    "movement": 23
+                },
+                {
+                    "from": 14,
+                    "to": 98,
+                    "movement": 84
+                },
+                {
+                    "from": 98,
+                    "to": 122,
+                    "movement": 24
+                },
+                {
+                    "from": 122,
+                    "to": 124,
+                    "movement": 2
+                },
+                {
+                    "from": 124,
+                    "to": 183,
+                    "movement": 59
+                }
+            ],
+            "total_head_movement": 236,
+            "average_head_movement": 29.5
+        },
+        "SCAN": {
+            "sequence": [
+                53,
+                37,
+                14,
+                0,
+                65,
+                67,
+                98,
+                122,
+                124,
+                183
+            ],
+            "movements": [
+                {
+                    "from": 53,
+                    "to": 37,
+                    "movement": 16
+                },
+                {
+                    "from": 37,
+                    "to": 14,
+                    "movement": 23
+                },
+                {
+                    "from": 14,
+                    "to": 0,
+                    "movement": 14
+                },
+                {
+                    "from": 0,
+                    "to": 65,
+                    "movement": 65
+                },
+                {
+                    "from": 65,
+                    "to": 67,
+                    "movement": 2
+                },
+                {
+                    "from": 67,
+                    "to": 98,
+                    "movement": 31
+                },
+                {
+                    "from": 98,
+                    "to": 122,
+                    "movement": 24
+                },
+                {
+                    "from": 122,
+                    "to": 124,
+                    "movement": 2
+                },
+                {
+                    "from": 124,
+                    "to": 183,
+                    "movement": 59
+                }
+            ],
+            "total_head_movement": 236,
+            "average_head_movement": 29.5
+        },
+        "C-SCAN": {
+            "sequence": [
+                53,
+                65,
+                67,
+                98,
+                122,
+                124,
+                183,
+                199,
+                0,
+                14,
+                37
+            ],
+            "movements": [
+                {
+                    "from": 53,
+                    "to": 65,
+                    "movement": 12
+                },
+                {
+                    "from": 65,
+                    "to": 67,
+                    "movement": 2
+                },
+                {
+                    "from": 67,
+                    "to": 98,
+                    "movement": 31
+                },
+                {
+                    "from": 98,
+                    "to": 122,
+                    "movement": 24
+                },
+                {
+                    "from": 122,
+                    "to": 124,
+                    "movement": 2
+                },
+                {
+                    "from": 124,
+                    "to": 183,
+                    "movement": 59
+                },
+                {
+                    "from": 183,
+                    "to": 199,
+                    "movement": 16
+                },
+                {
+                    "from": 199,
+                    "to": 0,
+                    "movement": 199
+                },
+                {
+                    "from": 0,
+                    "to": 14,
+                    "movement": 14
+                },
+                {
+                    "from": 14,
+                    "to": 37,
+                    "movement": 23
+                }
+            ],
+            "total_head_movement": 382,
+            "average_head_movement": 47.75
+        }
+    }
+}

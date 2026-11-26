@@ -1,0 +1,106 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>OS Resource Manager Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 35px;
+                background: #fff7f7;
+                color: #28253b;
+            }
+            h1, h2 { color: #5543a5; }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                background: white;
+                margin-bottom: 25px;
+            }
+            th, td {
+                border: 1px solid #e4dfea;
+                padding: 11px;
+                text-align: left;
+            }
+            th { background: #e9e3fa; }
+            .status {
+                padding: 15px;
+                background: #e0f2e9;
+                border-radius: 7px;
+            }
+            .winner {
+                padding: 15px;
+                background: white;
+                border-left: 5px solid #a183d9;
+                margin-bottom: 12px;
+            }
+            img {
+                max-width: 100%;
+                display: block;
+                margin: 18px auto 30px;
+                background: white;
+                border-radius: 8px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>OS Resource Manager Simulator</h1>
+        <p>Generated: 2026-11-27T00:21:43.663946+05:30</p>
+
+        <h2>CPU Scheduling Analysis</h2>
+        <table>
+            <tr>
+                <th>Algorithm</th>
+                <th>Avg Waiting</th>
+                <th>Avg Turnaround</th>
+                <th>Avg Response</th>
+                <th>CPU Utilization</th>
+                <th>Throughput</th>
+                <th>Makespan</th>
+            </tr>
+            <tr><td>FCFS</td><td>4.75</td><td>8.75</td><td>4.75</td><td>100.0%</td><td>0.25</td><td>16</td></tr><tr><td>SJF</td><td>4.0</td><td>8.0</td><td>4.0</td><td>100.0%</td><td>0.25</td><td>16</td></tr><tr><td>Priority</td><td>5.5</td><td>9.5</td><td>5.5</td><td>100.0%</td><td>0.25</td><td>16</td></tr><tr><td>Round Robin</td><td>5.0</td><td>9.0</td><td>1.5</td><td>100.0%</td><td>0.25</td><td>16</td></tr>
+        </table>
+
+        <h2>CPU Performance Findings</h2>
+        <div class="winner">
+            Best average waiting time:
+            <strong>SJF</strong>
+        </div>
+        <div class="winner">
+            Best average turnaround time:
+            <strong>SJF</strong>
+        </div>
+        <div class="winner">
+            Best average response time:
+            <strong>Round Robin</strong>
+        </div>
+
+        <h2>Memory Management Analysis</h2>
+        <table>
+            <tr>
+                <th>Algorithm</th>
+                <th>Utilization</th>
+                <th>Processes Allocated</th>
+            </tr>
+            <tr><td>first_fit</td><td>43.59%</td><td>3</td></tr><tr><td>best_fit</td><td>68.65%</td><td>4</td></tr><tr><td>worst_fit</td><td>43.59%</td><td>3</td></tr>
+        </table>
+
+        <h2>Deadlock Avoidance</h2>
+        <div class="status">
+            <strong>System Status: SAFE</strong>
+            <p>Safe Sequence: P1 → P3 → P4 → P0 → P2</p>
+        </div>
+
+        <h2>Disk Scheduling Analysis</h2>
+        <table>
+            <tr><th>Algorithm</th><th>Total Head Movement</th></tr>
+            <tr><td>FCFS</td><td>640</td></tr><tr><td>SSTF</td><td>236</td></tr><tr><td>SCAN</td><td>236</td></tr><tr><td>C-SCAN</td><td>382</td></tr>
+        </table>
+
+        <h2>Performance Charts</h2>
+        <img src="cpu_waiting_time.png" alt="cpu_waiting_time.png"><img src="cpu_turnaround_time.png" alt="cpu_turnaround_time.png"><img src="cpu_response_time.png" alt="cpu_response_time.png"><img src="cpu_utilization.png" alt="cpu_utilization.png"><img src="memory_utilization.png" alt="memory_utilization.png"><img src="disk_head_movement.png" alt="disk_head_movement.png">
+    </body>
+    </html>
+    

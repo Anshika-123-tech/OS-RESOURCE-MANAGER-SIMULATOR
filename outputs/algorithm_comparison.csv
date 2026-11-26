@@ -1,0 +1,32 @@
+module,algorithm,metric,value
+CPU Scheduling,FCFS,Average Waiting Time,4.75
+CPU Scheduling,FCFS,Average Turnaround Time,8.75
+CPU Scheduling,FCFS,Average Response Time,4.75
+CPU Scheduling,FCFS,CPU Utilization (%),100.0
+CPU Scheduling,FCFS,Throughput,0.25
+CPU Scheduling,FCFS,Makespan,16
+CPU Scheduling,SJF,Average Waiting Time,4.0
+CPU Scheduling,SJF,Average Turnaround Time,8.0
+CPU Scheduling,SJF,Average Response Time,4.0
+CPU Scheduling,SJF,CPU Utilization (%),100.0
+CPU Scheduling,SJF,Throughput,0.25
+CPU Scheduling,SJF,Makespan,16
+CPU Scheduling,Priority,Average Waiting Time,5.5
+CPU Scheduling,Priority,Average Turnaround Time,9.5
+CPU Scheduling,Priority,Average Response Time,5.5
+CPU Scheduling,Priority,CPU Utilization (%),100.0
+CPU Scheduling,Priority,Throughput,0.25
+CPU Scheduling,Priority,Makespan,16
+CPU Scheduling,Round Robin,Average Waiting Time,5.0
+CPU Scheduling,Round Robin,Average Turnaround Time,9.0
+CPU Scheduling,Round Robin,Average Response Time,1.5
+CPU Scheduling,Round Robin,CPU Utilization (%),100.0
+CPU Scheduling,Round Robin,Throughput,0.25
+CPU Scheduling,Round Robin,Makespan,16
+Memory Management,first_fit,Memory Utilization (%),43.59
+Memory Management,best_fit,Memory Utilization (%),68.65
+Memory Management,worst_fit,Memory Utilization (%),43.59
+Disk Scheduling,FCFS,Total Head Movement,640
+Disk Scheduling,SSTF,Total Head Movement,236
+Disk Scheduling,SCAN,Total Head Movement,236
+Disk Scheduling,C-SCAN,Total Head Movement,382
